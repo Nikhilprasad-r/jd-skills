@@ -6,6 +6,8 @@ It scores existing resume .docx files against the JD, reports the best match and
 
 ## Files
 - `SKILL.md`: the skill itself (frontmatter plus instructions).
+- `sample-resume-template.docx`: an empty, placeholder-only resume showing the layout the skill edits (header, summary, skill rows, role lines with bullets, a project block, earlier experience, education). Copy it and fill the placeholders when there is no base resume yet.
+- `sample-resume-template.pdf`: the same template as a PDF, viewable directly on GitHub.
 
 ## Resume kit
 The skill works from four markdown files that it creates, after asking first, when they are missing: `candidate-profile.md`, `work-history.md`, `confirmed-experience.md` and `resume-rules.md`. They hold personal career details, so they are never stored in this repo.
